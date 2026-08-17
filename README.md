@@ -8,7 +8,7 @@ sdk_version: 5.20.0
 app_file: app.py
 pinned: false
 license: agpl-3.0
-short_description: Search, ask questions & filter topics in the CogitoErgoSumma corpus.
+short_description: Q&A and semantic explorer for CogitoErgoSumma corpus
 ---
 
 # Cogito Ergo Summa Corpus Explorer & Q&A
